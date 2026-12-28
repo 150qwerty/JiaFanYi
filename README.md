@@ -1,6 +1,10 @@
 # 嘉翻译
 
-嘉翻译是一款 Windows 桌面 PDF 翻译工具，支持离线翻译、批量处理和保留原版式导出。软件自带本地模型，也可以接入兼容 Chat Completions 的 API。
+嘉翻译是一款 Windows 桌面 PDF 翻译工具，支持离线翻译、批量处理和保留原版式导出。
+
+**本项目由 ChatGPT 全程 AI 制作。** 从界面设计、功能开发到打包测试和文档编写，均由 ChatGPT 根据作者的需求和反馈完成。
+
+内置 **[Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B)**（约 17 亿参数），采用 Unsloth 量化的 GGUF 模型。默认在本机离线翻译，无需 ChatGPT 账号或 API 密钥。也可以自行配置兼容 Chat Completions 的 API。
 
 **[下载 Windows x64 版本](https://github.com/150qwerty/JiaFanYi/releases/latest)** · [安装与排错](docs/install.md) · [使用教程](docs/guide.md) · [组件与许可说明](docs/components.md)
 
