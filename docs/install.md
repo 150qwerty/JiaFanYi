@@ -38,7 +38,7 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath .\JiaFanYi-v1.0-Windows-x64.zip
 ```
 
-V1.0 便携包的 SHA-256 为 `CE5BE824834EEE6B332F5DEF633F03C830D91B68FE12F27F4AF33655F335D9A7`。
+V1.0 压缩包的 SHA-256 为 `CE5BE824834EEE6B332F5DEF633F03C830D91B68FE12F27F4AF33655F335D9A7`。
 
 ## 排查问题
 
@@ -53,4 +53,4 @@ V1.0 便携包的 SHA-256 为 `CE5BE824834EEE6B332F5DEF633F03C830D91B68FE12F27F4
 
 ## 更新、换机和卸载
 
-关闭程序后将新版解压到新目录，确认可用后再处理旧版。翻译记录等本机数据保存在 `%LOCALAPPDATA%\YiyePDF`，不会随便携包自动迁移。换机或清理数据前请先导出重要译文。移除程序文件夹后，本机记录仍可能保留。
+关闭程序后将新版解压到新目录，确认可用后再处理旧版。翻译记录等本机数据保存在 `%LOCALAPPDATA%\YiyePDF`，换电脑时不会自动迁移。换机或清理数据前请先导出重要译文。移除程序文件夹后，本机记录仍可能保留。
