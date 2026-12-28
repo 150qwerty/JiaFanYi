@@ -2,7 +2,7 @@
 
 嘉翻译是一款 Windows 桌面 PDF 翻译工具，支持离线翻译、批量处理和保留原版式导出。软件自带本地模型，也可以接入兼容 Chat Completions 的 API。
 
-**[下载 Windows x64 便携版](https://github.com/150qwerty/JiaFanYi/releases/latest)** · [安装与排错](docs/install.md) · [使用教程](docs/guide.md) · [组件与许可说明](docs/components.md)
+**[下载 Windows x64 版本](https://github.com/150qwerty/JiaFanYi/releases/latest)** · [安装与排错](docs/install.md) · [使用教程](docs/guide.md) · [组件与许可说明](docs/components.md)
 
 > **本地翻译对电脑性能要求较高。** 建议使用至少 8 GB 内存的电脑。支持 Vulkan 的显卡可以加速翻译。仅使用 CPU 时，翻译长文档或批量处理多份 PDF 可能需要较长时间，建议先试译一两页，看看实际速度。
 
@@ -42,4 +42,4 @@
 - 扫描图片、文字转曲或带密码的 PDF 可能无法提取文字。可先使用 OCR 生成带文字层的 PDF。
 - 选页控制翻译范围。保留原版式导出时，未翻译的页面可能仍保留原文，详见[导出说明](docs/guide.md#导出与记录)。
 - 译文仅供辅助阅读。涉及设备操作、电气参数或安全要求时，请核对原始资料。
-- 本仓库用于分发 Windows 便携版和维护用户文档。提交问题时请提供系统版本、操作步骤和脱敏截图，避免上传密钥和私密文件。
+- 提交问题时请提供系统版本、操作步骤和脱敏截图，避免上传密钥和私密文件。
