@@ -12,6 +12,12 @@
 
 ![嘉翻译主界面，左侧选择文件或文件夹，右侧设置翻译语言、页码与输出位置](assets/home.jpg)
 
+## 翻译效果
+
+下图是 STM32G474 数据手册的第一页。左侧为英文原文，右侧为简体中文译文。选择「保留原版式」后，可以对照查看双栏正文、芯片封装图和参数列表。
+
+![STM32G474 数据手册翻译效果，左侧为英文原文，右侧为简体中文译文](assets/stm32g474-translation.png)
+
 ## 使用教程
 
 1. **下载并解压**。在[发行页面](https://github.com/150qwerty/JiaFanYi/releases/latest)的 **Assets** 下下载 `JiaFanYi-v1.0-Windows-x64.zip`。完整解压后，双击 **嘉翻页.exe** 启动。V1.0 仍沿用这个文件名。
